@@ -1,21 +1,18 @@
 # IFJ25 Compiler Project
+
 ## Useful links
 - [Official IFJ website](https://www.fit.vut.cz/study/course/IFJ/public/project/index.php.cz)
 - [Assignment](assignment/project_assignment_IFJ_a_IAL_2025.pdf) and [assignment section](assignment)
 - [Documentation](documentation/ifj25_documentation.pdf)
 - [Presentation](documentation/ifj25_compiler_presentation.pdf) and it's [accompanying text](documentation/ifj25_compiler_text_presentation.pdf)
+
 ## Team (xmervaj00)
+- Jaroslav Mervart (xmervaj00) / 5r6t
+- Veronika Kubová (xkubovv00) / Veradko
+- Jozef Matus (xmatusj00) / karfisk
+- Jan Hájek (xhajekj00) / Wekk
 
-> Jaroslav Mervart (xmervaj00) / 5r6t
-
-> Veronika Kubová (xkubovv00) / Veradko
-
-> Jozef Matus (xmatusj00) / karfisk
-
-> Jan Hájek (xhajekj00) / Wekk
----
 ## To-Do
-
 - [x] choose assignment variant:
     - Assignment variant with the implementation of the symbol table using a table with scattered items with implicit chaining of items (TRP with open addressing)
     - AST variant - assignment with the implementation of the symbol table as a height-balanced binary search tree
@@ -23,11 +20,9 @@
 - [x] try out the git functionality, etc. (e.g. everyone adds a few constants for error messages, see assignment page?)
 
 ## Deadlines
-
 - The coding part should be done by 18. 11. 2025
-- Submission of the entire project - 3. 12. 2025
+- Submission by 3. 12. 2025
 
----
 ## Notes/Disclaimers
 - Running `make` builds the compiler.
 - Script [is_it_ok.sh](is_it_ok.sh) has been included with the assignment and belongs to its rightful owners. It is included for informational and testing purposes.
@@ -129,3 +124,10 @@ Formatted output:
 ```
 
 Repository created: 16 September 2025
+
+## License
+This project is licensed under the GNU General Public License v3.0 or later.
+
+See the LICENSE file for details.
+
+Copyright (C) 2026 Jaroslav Mervart, Veronika Kubová, Jozef Matus, Jan Hájek
